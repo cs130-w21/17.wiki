@@ -6,7 +6,7 @@
 
 * ## Sending Invitations & sharing schedules
      ## 1. Login
-         - dsfds
+          - dsfds
      ## 2. Sync Calander
      ## 3. Send Invitation
 
