@@ -7,6 +7,7 @@ To use the application, head over to http://www.easy-meet-w21project.com/ (it ma
 * ## Sending Invitations & sharing schedules
      ## 1. Login
          ## d
+![Login](https://i.imgur.com/GazQrK6.png)
      ## 2. Sync Calander
      ## 3. Generate the Link
      ## 4. Pur Information
@@ -19,4 +20,3 @@ To use the application, head over to http://www.easy-meet-w21project.com/ (it ma
      ## 4. Edit your appointment
      ## 5. Save
 
-![Image of Yaktocat](https://i.imgur.com/GazQrK6.png)
