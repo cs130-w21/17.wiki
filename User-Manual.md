@@ -4,10 +4,10 @@
 
 # Use Instructions
 
-* Sending Invitations & sharing schedules
+* ## Sending Invitations & sharing schedules
 1. ## Login
 2. ## Sync Calander
 3. Send Invitation
 
-* Receiving Invitations & making an appointment 
+* ## Receiving Invitations & making an appointment 
 ## Recieve Invitation
