@@ -17,4 +17,6 @@ To use the application, head over to http://www.easy-meet-w21project.com/ (it ma
      ## 2. Open the Invitation Link
      ## 3. Pick your timeslot 
      ## 4. Edit your appointment
-     ## 5![](https://imgur.com/GazQrK6). Save
+     ## 5. Save
+
+![ddd](https://imgur.com/GazQrK6)
