@@ -19,4 +19,4 @@ To use the application, head over to http://www.easy-meet-w21project.com/ (it ma
      ## 4. Edit your appointment
      ## 5. Save
 
-![ddd](https://imgur.com/GazQrK6)
+[Imgur](https://i.imgur.com/GazQrK6.png)
