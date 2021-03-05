@@ -8,7 +8,13 @@ To use the application, head over to http://www.easy-meet-w21project.com/ (it ma
      ## 1. Login
          ## d
      ## 2. Sync Calander
-     ## 3. Send Invitation
+     ## 3. Generate the Link
+     ## 4. Pur Information
+     ## 5. Send Invitation
 
 * ## Receiving Invitations & making an appointment 
      ## 1. Recieve Invitation
+     ## 2. Open the Invitation Link
+     ## 3. Pick your timeslot 
+     ## 4. Edit your appointment
+     ## 5![](https://imgur.com/GazQrK6). Save
