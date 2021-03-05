@@ -6,7 +6,7 @@ To use the application, head over to http://www.easy-meet-w21project.com/ (it ma
 
 * ## Sending Invitations & sharing schedules
      ## 1. Login
-         * ## d
+         * ### d
      ![Login](https://i.imgur.com/lKsiCQQ.png){width=50%}
      ## 2. Sync Calander
      ## 3. Generate the Link
