@@ -19,7 +19,7 @@
 
      ![Signin with google](https://i.imgur.com/cRe4G1t.png)
 
-     * If this is your first-time login, the following step for syncing your calendar is required.
+     * If this is a first-time login, the following step for syncing your calendar is required.
 
      ## 2. Sync Calendar
 
