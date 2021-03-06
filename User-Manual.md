@@ -50,6 +50,10 @@
      * Click on "My Calendar" to view your calendar
 
      ![Generate the link](https://i.imgur.com/SukgPBA.png)
+
+     * The Calendar will show this week's schedule by default, you can toggle between different days/weeks/months by clicking the left/right arrow.
+     * the calendar will display the schedule in weeks by default, but you can switch to day/month by clicking the "week" button on the right top corner.
+     * The "Today" button will direct you to the current day/week/month 
    
      ![today button](https://i.imgur.com/LqpNwRx.png)
   
@@ -68,23 +72,25 @@
 
      ## 4. Generate the Link
 
-    
-
      * Click the "Generate Invitation" button
       
      ![generate link](https://i.imgur.com/j7esAq4.png)
 
      ## 5. Put Information
  
+     * input invitee's name and email
+
      ![invite info](https://i.imgur.com/RDqtv2Q.png)
 
-     wrong info
+     * If either the name or email is invalid, the following error message will pop up after sending it.
 
      ![Imgur](https://i.imgur.com/XMgJbsq.png)
 
      ## 6. Send Invitation
 
-     ![attempting inv](https://i.imgur.com/8Umfjaz.png)
+     * if the name and email are valid, it will display the message that the invitation has been successfully sent. 
+
+     ![attempting inv][Imgur](https://i.imgur.com/kZ7WwXg.png)
      ![succ inv](https://i.imgur.com/a9UWeqH.png)
     
 
