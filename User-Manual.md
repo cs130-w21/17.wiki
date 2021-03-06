@@ -12,7 +12,7 @@
 
      * Click on the Login button on the left top corner of the page to log in with your Google account.
 
-     ![Login](https://i.imgur.com/lKsiCQQ.png)
+     ![login](https://i.imgur.com/hdtZZXF.png)
 
      * The Google login page will pop up and ask for your google email and password to log in.
     
