@@ -10,7 +10,7 @@
      Once you’ve done that, you can send an invitation to someone.
      ## 1. Login
 
-     * Click on the Login button on the left top corner of the page to log in with your Google account.
+     * Click on the Login button on the top left corner of the page to log in with your Google account.
 
      ![login](https://i.imgur.com/hdtZZXF.png)
 
