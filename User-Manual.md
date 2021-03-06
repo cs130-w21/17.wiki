@@ -101,8 +101,8 @@
     
 
 * ## Secondary User: Receiving Invitations & making an appointment 
-* Secondary users can click the link in their email, and they’ll be directed to a page where they can see your available times without the requirement of logging in. Once they choose one, your calendar will be updated and your meeting will be scheduled.
-     ## 1. Recieve Invitation
+* Secondary users can click the link in their email, and they’ll be directed to a page where they can see the inviter's available times without the requirement of logging in. Once they choose one, the inviter's calendar will be updated and the meeting will be scheduled.
+     ## 1. Receive Invitation
     
      * The invitee who gets invited should have the following email with the link.
 
