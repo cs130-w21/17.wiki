@@ -67,8 +67,20 @@
      * Click the "Generate Invitation" button
       
      ![generate link](https://i.imgur.com/j7esAq4.png)
+
      ## 5. Put Information
+ 
+     ![invite info](https://i.imgur.com/RDqtv2Q.png)
+
+     wrong info
+
+     ![Imgur](https://i.imgur.com/XMgJbsq.png)
+
      ## 6. Send Invitation
+
+     ![attempting inv](https://i.imgur.com/8Umfjaz.png)
+     ![succ inv](https://i.imgur.com/a9UWeqH.png)
+    
 
 * ## Second User: Receiving Invitations & making an appointment 
      ## 1. Recieve Invitation
