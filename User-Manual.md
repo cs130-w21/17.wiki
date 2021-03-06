@@ -39,7 +39,10 @@
      ![agree permission](https://i.imgur.com/cvo9MrJ.png)
 
      * After logging in, the following home page should show up.
-   
+     * Now the login button becomes logout, we will be logged out if we click on it
+     * Home button will direct us to the home page, which is the current page
+     * My Calendar will display the synced google calendar
+
      ![Home page](https://i.imgur.com/sfDKHL9.png)
 
      ## 3. Modify your Calendar 
