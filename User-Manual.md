@@ -12,12 +12,12 @@
 
      * Click on the Login button on the top left corner of the page to log in with your Google account.
 
-     ![login](https://i.imgur.com/hdtZZXF.png)
+     ![login](https://i.imgur.com/pzQbOpL.png)
 
      * The Google login page will pop up and ask for your google email and password to log in.
     
 
-     ![Signin with google](https://i.imgur.com/cRe4G1t.png)
+     ![Signin with google](https://i.imgur.com/LH4tEp1.png)
 
      * If this is a first-time login, the following step for syncing your calendar is required.
 
@@ -30,31 +30,31 @@
      
      * Click "Continue" 
 
-     ![Verify App](https://i.imgur.com/lcrrKy7.png)
+     ![Verify App](https://i.imgur.com/nSBsvav.png)
      
 
      * Then it will ask you for permission to access your Google calendar. 
      * Click "Allow'
 
-     ![agree on access Google Calendar](https://i.imgur.com/g83f9AD.png)
+     ![agree on access Google Calendar](https://i.imgur.com/J49HzFy.png)
 
      * Since we just need permission to access the calendar, just mark the last entry. (It should be automatically marked by default). 
      * Click "Allow" 
 
-     ![agree permission](https://i.imgur.com/cvo9MrJ.png)
+     ![agree permission](https://i.imgur.com/CrrYWkH.png)
 
      * After logging in, the following home page should show up.
      * Now the login becomes logout, you will be logged out if you click on it.
      * "Home" will direct you to the home page, which is the current page.
      * "My Calendar" will display the synced google calendar.
 
-     ![Home page](https://i.imgur.com/sfDKHL9.png)
+     ![Home page](https://i.imgur.com/Cy78v3d.png)
 
      ## 3. Modify your Calendar 
 
      * Click on "My Calendar" to view your calendar
 
-     ![Generate the link](https://i.imgur.com/SukgPBA.png)
+     ![My calendar](https://i.imgur.com/D5Dd9Ky.png)
 
      * The calendar will show this week's schedule by default, you can toggle between different days/weeks/months (depends on the display form) by clicking the left/right arrow.
      * The calendar will display the schedule in weeks by default, but you can switch the display form to day/month by clicking the "week" on the right top corner.
