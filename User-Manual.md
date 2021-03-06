@@ -24,9 +24,14 @@
      ## 2. Sync Calander
 
      * If this is your first-time login, it will first verify if you want to give the website permission to access your account for safety.
-     * Click "Continue." 
+     * Since our application has not been verified by google, we need to whitelist our users' emails on our google develper console before they can actually run the app properly.
+     * Keerti and Doruk's emails are whitelisted alreday so they are free to test our project.
+     ![test users](https://i.imgur.com/4Kpcb0Q.png)
+     
+     * Click "Continue" 
 
      ![Verify App](https://i.imgur.com/lcrrKy7.png)
+     
 
      * Then it will ask you for permission to access your Google calendar. 
      * Click "Allow'
@@ -34,14 +39,14 @@
      ![agree on access Google Calendar](https://i.imgur.com/g83f9AD.png)
 
      * Since we just need permission to access the calendar, so just mark on the last entry. (It should be automatically marked by default). 
-     * click "Allow." 
+     * click "Allow" 
 
      ![agree permission](https://i.imgur.com/cvo9MrJ.png)
 
      * After logging in, the following home page should show up.
-     * Now the login button becomes logout, we will be logged out if we click on it.
-     * Home button will direct us to the home page, which is the current page.
-     * My Calendar will display the synced google calendar.
+     * Now the login becomes logout, you will be logged out if you click on it.
+     * "Home" will direct you to the home page, which is the current page.
+     * "My Calendar" will display the synced google calendar.
 
      ![Home page](https://i.imgur.com/sfDKHL9.png)
 
@@ -51,9 +56,9 @@
 
      ![Generate the link](https://i.imgur.com/SukgPBA.png)
 
-     * The Calendar will show this week's schedule by default, you can toggle between different days/weeks/months by clicking the left/right arrow.
-     * the calendar will display the schedule in weeks by default, but you can switch to day/month by clicking the "week" button on the right top corner.
-     * The "Today" button will direct you to the current day/week/month. 
+     * The Calendar will show this week's schedule by default, you can toggle between different days/weeks/months (depends on the display form) by clicking the left/right arrow.
+     * the calendar will display the schedule in weeks by default, but you can switch the display form to day/month by clicking the "week" on the right top corner.
+     * "Today" will direct you to the current day/week/month (also depends on the display form). 
    
      ![today button](https://i.imgur.com/LqpNwRx.png)
   
@@ -73,7 +78,7 @@
 
      ## 4. Generate the Link
 
-     * Click the "Generate Invitation" button
+     * Click the "Generate Invitation"
       
      ![generate link](https://i.imgur.com/j7esAq4.png)
 
@@ -98,21 +103,44 @@
 * ## Second User: Receiving Invitations & making an appointment 
      ## 1. Recieve Invitation
     
-     * The invitee who gets invited should get the following email with the link.
+     * The invitee who gets invited should have the following email with the link.
 
      ![inv email](https://i.imgur.com/EqTSkTW.png)
 
      ## 2. Open the Invitation Link
-     * open the link
 
-     *loading page
+     * click on the "Eazy Meet" link, and it will dircect you to the invitation page.
+     * *It might take few second to load your calendar.
+
      ![loading page](https://i.imgur.com/Itx3h1C.png)
 
-     *error page
+     * If something went wrong, ie, the invitation is expired or the id is invalid, the error page will show up.
     
      ![error page](https://i.imgur.com/vDwuFGG.png)
-     
+ 
      ## 3. Pick your timeslot 
+
+     * After loading is finsihed, the inviter's calendar will be displayed, which all the events added by the inviter or other invitees are marked as "unavaliable."
+
+     ![inviteecalendar](https://i.imgur.com/TjlReKy.png)
      ## 4. Edit your appointment
+
+     * double click on the free time slots to add an appointment in, and input the appointment information. 
+
+     ![appointment](https://i.imgur.com/ps8dtYP.png)
+
      ## 5. Save
 
+    * After saving it, it will display the success page.
+    * If you refresh/reenter this page, this page will shows the expiration page since the appoinment with this invitation was already made.
+    * If you want to make another appointment, another invitation is required.
+
+    ![success](https://i.imgur.com/T6C7cMg.png) 
+
+    * the appointment will be added to the inviter's calendar, and inviter could see it from his calendar's page.
+
+    ![added](https://i.imgur.com/yZPNyiD.png)
+
+    * if user plans to make another appointment, he is able to see his previous appoinment but not be able to edit it.    
+
+    ![another appointment](https://i.imgur.com/OhTwVw4.png)
