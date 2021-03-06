@@ -60,7 +60,7 @@
      * The calendar will display the schedule in weeks by default, but you can switch the display form to day/month by clicking the "week" on the right top corner.
      * "Today" will direct you to the current day/week/month (also depends on the display form). 
    
-     ![today button](https://i.imgur.com/LqpNwRx.png)
+     ![today button](https://i.imgur.com/ewsUNuj.png)
   
      * Double click on the time slot you want to add an event in.
 
