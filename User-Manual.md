@@ -33,7 +33,8 @@
 
      ![agree on access Google Calendar](https://i.imgur.com/g83f9AD.png)
 
-     * Since we just need permission to access the calendar, so just click on the last entry and then click "Allow" 
+     * Since we just need permission to access the calendar, so just mark on the last entry. (It should be automatically marked by default) 
+     * click "Allow." 
 
      ![agree permission](https://i.imgur.com/cvo9MrJ.png)
 
@@ -46,7 +47,9 @@
      * Click on "My Calendar" to view your calendar
 
      ![Generate the link](https://i.imgur.com/SukgPBA.png)
-     
+   
+     ![today button](https://i.imgur.com/LqpNwRx.png)
+  
      * Double click on the time slot you want to add an event in
 
      ![calendar](https://i.imgur.com/4A2uBPE.png)
