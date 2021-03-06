@@ -1,22 +1,74 @@
 # User Manual
 
 # Installation
-To use the application, head over to http://www.easy-meet-w21project.com/ (it may take a bit to start if it hasn’t been accessed in a while).
+* To use the application, head over to http://www.easy-meet-w21project.com/ (it may take a bit to start if it hasn’t been accessed in a while).
+* Have a good network
 # Use Instructions
 
 * ## Sending Invitations & sharing schedules
-     Login with your Google account to sync your calendar with the application. Once you’ve done that, you can send an invitation to someone.
+     Log in with your Google account to sync your calendar with the application. 
+     Once you’ve done that, you can send an invitation to someone.
      ## 1. Login
-     
+
+     * Click on the Login button on the left top corner of the page to log in with your Google account.
+
      ![Login](https://i.imgur.com/lKsiCQQ.png)
+
+     * The Google login page will pop up and ask for your google email and password to log in.
+    
+
      ![Signin with google](https://i.imgur.com/cRe4G1t.png)
+
+     * If this is your first-time login, the following step for syncing your calendar is required.
+
      ## 2. Sync Calander
+
+     * If this is your first-time login, it will first verify if you want to give the website permission to access your account for safety.
+     * Click "Continue" 
+
      ![Verify App](https://i.imgur.com/lcrrKy7.png)
-     ![agree access Google Calendar](https://i.imgur.com/g83f9AD.png)
+
+     * Then it will ask you for permission to access your Google calendar. 
+     * Click "Allow'
+
+     ![agree on access Google Calendar](https://i.imgur.com/g83f9AD.png)
+
+     * Since we just need permission to access the calendar, so just click on the last entry and then click "Allow" 
+
      ![agree permission](https://i.imgur.com/cvo9MrJ.png)
-     ## 3. Generate the Link
-     ## 4. Pur Information
-     ## 5. Send Invitation
+
+     * After logging in, the following home page should show up.
+   
+     ![Home page](https://i.imgur.com/sfDKHL9.png)
+
+     ## 3. Modify your Calendar 
+
+     * Click on "My Calendar" to view your calendar
+
+     ![Generate the link](https://i.imgur.com/SukgPBA.png)
+     
+     * Double click on the time slot you want to add an event in
+
+     ![calendar](https://i.imgur.com/4A2uBPE.png)
+
+     * Put down your event information and save
+     * You can also click on the "X" to discard the change.
+
+     ![mmodify events](https://i.imgur.com/Ax6AzPC.png)
+
+    * Add the event successfully 
+
+    ![add event](https://i.imgur.com/m7jWdQL.png)
+
+     ## 4. Generate the Link
+
+    
+
+     * Click the "Generate Invitation" button
+      
+     ![generate link](https://i.imgur.com/j7esAq4.png)
+     ## 5. Put Information
+     ## 6. Send Invitation
 
 * ## Receiving Invitations & making an appointment 
      ## 1. Recieve Invitation
