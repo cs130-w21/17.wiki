@@ -24,7 +24,7 @@
      ## 2. Sync Calander
 
      * If this is your first-time login, it will first verify if you want to give the website permission to access your account for safety.
-     * Click "Continue" 
+     * Click "Continue." 
 
      ![Verify App](https://i.imgur.com/lcrrKy7.png)
 
@@ -33,15 +33,15 @@
 
      ![agree on access Google Calendar](https://i.imgur.com/g83f9AD.png)
 
-     * Since we just need permission to access the calendar, so just mark on the last entry. (It should be automatically marked by default) 
+     * Since we just need permission to access the calendar, so just mark on the last entry. (It should be automatically marked by default). 
      * click "Allow." 
 
      ![agree permission](https://i.imgur.com/cvo9MrJ.png)
 
      * After logging in, the following home page should show up.
-     * Now the login button becomes logout, we will be logged out if we click on it
-     * Home button will direct us to the home page, which is the current page
-     * My Calendar will display the synced google calendar
+     * Now the login button becomes logout, we will be logged out if we click on it.
+     * Home button will direct us to the home page, which is the current page.
+     * My Calendar will display the synced google calendar.
 
      ![Home page](https://i.imgur.com/sfDKHL9.png)
 
@@ -53,20 +53,21 @@
 
      * The Calendar will show this week's schedule by default, you can toggle between different days/weeks/months by clicking the left/right arrow.
      * the calendar will display the schedule in weeks by default, but you can switch to day/month by clicking the "week" button on the right top corner.
-     * The "Today" button will direct you to the current day/week/month 
+     * The "Today" button will direct you to the current day/week/month. 
    
      ![today button](https://i.imgur.com/LqpNwRx.png)
   
-     * Double click on the time slot you want to add an event in
+     * Double click on the time slot you want to add an event in.
 
      ![calendar](https://i.imgur.com/4A2uBPE.png)
 
-     * Put down your event information and save
+     * Put down your event information and save.
      * You can also click on the "X" to discard the change.
 
      ![mmodify events](https://i.imgur.com/Ax6AzPC.png)
 
     * Add the event successfully 
+    * The invitee then would see this time slot as "not available."
 
     ![add event](https://i.imgur.com/m7jWdQL.png)
 
