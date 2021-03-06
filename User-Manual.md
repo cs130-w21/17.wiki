@@ -91,7 +91,7 @@
 
      * if the name and email are valid, it will display the message that the invitation has been successfully sent. 
 
-     ![attempting inv][Imgur](https://i.imgur.com/kZ7WwXg.png)
+     ![attempting inv](https://i.imgur.com/kZ7WwXg.png)
      ![succ inv](https://i.imgur.com/a9UWeqH.png)
     
 
