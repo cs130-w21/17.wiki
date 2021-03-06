@@ -100,7 +100,8 @@
      ![succ inv](https://i.imgur.com/a9UWeqH.png)
     
 
-* ## Second User: Receiving Invitations & making an appointment 
+* ## Secondary User: Receiving Invitations & making an appointment 
+* Secondary users can click the link in their email, and they’ll be directed to a page where they can see your available times without the requirement of logging in. Once they choose one, your calendar will be updated and your meeting will be scheduled.
      ## 1. Recieve Invitation
     
      * The invitee who gets invited should have the following email with the link.
