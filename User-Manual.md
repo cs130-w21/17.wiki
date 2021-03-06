@@ -5,7 +5,7 @@
 * Have a good network
 # Use Instructions
 
-* ## Sending Invitations & sharing schedules
+* ## Primary User: Sending Invitations & sharing schedules
      Log in with your Google account to sync your calendar with the application. 
      Once you’ve done that, you can send an invitation to someone.
      ## 1. Login
@@ -70,7 +70,7 @@
      ## 5. Put Information
      ## 6. Send Invitation
 
-* ## Receiving Invitations & making an appointment 
+* ## Second User: Receiving Invitations & making an appointment 
      ## 1. Recieve Invitation
      ## 2. Open the Invitation Link
      ## 3. Pick your timeslot 
