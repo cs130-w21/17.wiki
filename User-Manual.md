@@ -24,8 +24,8 @@
      ## 2. Sync Calander
 
      * If this is your first-time login, it will first verify if you want to give the website permission to access your account for safety.
-     * Since our application has not been verified by google, we need to whitelist our users' emails on our google develper console before they can actually run the app properly.
-     * Keerti and Doruk's emails are whitelisted alreday so they are free to test our project.
+     * Since our application has not been verified by Google, we need to whitelist our users' emails on our google developer console before they can actually run the app properly.
+     * Keerti and Doruk's emails are whitelisted already so they are free to test our project.
      ![test users](https://i.imgur.com/4Kpcb0Q.png)
      
      * Click "Continue" 
@@ -109,8 +109,8 @@
 
      ## 2. Open the Invitation Link
 
-     * click on the "Eazy Meet" link, and it will dircect you to the invitation page.
-     * *It might take few second to load your calendar.
+     * click on the "Eazy Meet" link, and it will direct you to the invitation page.
+     * *It might take a few seconds to load your calendar.
 
      ![loading page](https://i.imgur.com/Itx3h1C.png)
 
@@ -120,7 +120,7 @@
  
      ## 3. Pick your timeslot 
 
-     * After loading is finsihed, the inviter's calendar will be displayed, which all the events added by the inviter or other invitees are marked as "unavaliable."
+     * After loading is finished, the inviter's calendar will be displayed, which all the events added by the inviter or other invitees are marked as "unavailable."
 
      ![inviteecalendar](https://i.imgur.com/TjlReKy.png)
      ## 4. Edit your appointment
@@ -132,15 +132,15 @@
      ## 5. Save
 
     * After saving it, it will display the success page.
-    * If you refresh/reenter this page, this page will shows the expiration page since the appoinment with this invitation was already made.
+    * If you refresh/reenter this page, this page will show the expiration page since the appointment with this invitation was already made.
     * If you want to make another appointment, another invitation is required.
 
     ![success](https://i.imgur.com/T6C7cMg.png) 
 
-    * the appointment will be added to the inviter's calendar, and inviter could see it from his calendar's page.
+    * the appointment will be added to the inviter's calendar, and the inviter could see it from his calendar's page.
 
     ![added](https://i.imgur.com/yZPNyiD.png)
 
-    * if user plans to make another appointment, he is able to see his previous appoinment but not be able to edit it.    
+    * if the user plans to make another appointment, he is able to see his previous appointment but not able to edit it.    
 
     ![another appointment](https://i.imgur.com/OhTwVw4.png)
