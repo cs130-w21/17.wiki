@@ -97,7 +97,21 @@
 
 * ## Second User: Receiving Invitations & making an appointment 
      ## 1. Recieve Invitation
+    
+     * The invitee who gets invited should get the following email with the link.
+
+     ![inv email](https://i.imgur.com/EqTSkTW.png)
+
      ## 2. Open the Invitation Link
+     * open the link
+
+     *loading page
+     ![loading page](https://i.imgur.com/Itx3h1C.png)
+
+     *error page
+    
+     ![error page](https://i.imgur.com/vDwuFGG.png)
+     
      ## 3. Pick your timeslot 
      ## 4. Edit your appointment
      ## 5. Save
