@@ -56,7 +56,7 @@
 
      ![My calendar](https://i.imgur.com/D5Dd9Ky.png)
 
-     * The calendar will show this week's schedule by default, you can toggle between different days/weeks/months (depends on the display form) by clicking the left/right arrow.
+     * The calendar will show this week's schedule by default, but you can toggle between different days/weeks/months (depends on the display form) by clicking the left/right arrow.
      * The calendar will display the schedule in weeks by default, but you can switch the display form to day/month by clicking the "week" on the right top corner.
      * "Today" will direct you to the current day/week/month (also depends on the display form). 
    
@@ -101,7 +101,7 @@
     
 
 * ## Secondary User: Receiving Invitations & making an appointment 
-* Secondary users can click the link in their email, and they’ll be directed to a page where they can see the inviter's available times without the requirement of logging in. Once they choose one, the inviter's calendar will be updated and the meeting will be scheduled.
+* Secondary users can click the link in their email, and they’ll be directed to a page where they can see the inviter's available times without having to log in. Once they choose and fill an available time, the inviter's calendar will be updated and the meeting will be scheduled.
      ## 1. Receive Invitation
     
      * The invitee who gets invited should have the following email with the link.
