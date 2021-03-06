@@ -21,9 +21,9 @@
 
      * If this is your first-time login, the following step for syncing your calendar is required.
 
-     ## 2. Sync Calander
+     ## 2. Sync Calendar
 
-     * If this is your first-time login, it will first verify if you want to give the website permission to access your account for safety.
+     * If this is a first-time login, it will first verify if you want to give the website permission to access your account for safety.
      * Since our application has not been verified by Google, we need to whitelist our users' emails on our google developer console before they can actually run the app properly.
      * Keerti and Doruk's emails are whitelisted already so they are free to test our project.
      ![test users](https://i.imgur.com/4Kpcb0Q.png)
@@ -38,8 +38,8 @@
 
      ![agree on access Google Calendar](https://i.imgur.com/g83f9AD.png)
 
-     * Since we just need permission to access the calendar, so just mark on the last entry. (It should be automatically marked by default). 
-     * click "Allow" 
+     * Since we just need permission to access the calendar, just mark the last entry. (It should be automatically marked by default). 
+     * Click "Allow" 
 
      ![agree permission](https://i.imgur.com/cvo9MrJ.png)
 
@@ -56,8 +56,8 @@
 
      ![Generate the link](https://i.imgur.com/SukgPBA.png)
 
-     * The Calendar will show this week's schedule by default, you can toggle between different days/weeks/months (depends on the display form) by clicking the left/right arrow.
-     * the calendar will display the schedule in weeks by default, but you can switch the display form to day/month by clicking the "week" on the right top corner.
+     * The calendar will show this week's schedule by default, you can toggle between different days/weeks/months (depends on the display form) by clicking the left/right arrow.
+     * The calendar will display the schedule in weeks by default, but you can switch the display form to day/month by clicking the "week" on the right top corner.
      * "Today" will direct you to the current day/week/month (also depends on the display form). 
    
      ![today button](https://i.imgur.com/LqpNwRx.png)
@@ -69,7 +69,7 @@
      * Put down your event information and save.
      * You can also click on the "X" to discard the change.
 
-     ![mmodify events](https://i.imgur.com/Ax6AzPC.png)
+     ![modify events](https://i.imgur.com/Ax6AzPC.png)
 
     * Add the event successfully 
     * The invitee then would see this time slot as "not available."
@@ -84,7 +84,7 @@
 
      ## 5. Put Information
  
-     * input invitee's name and email
+     * Input invitee's name and email
 
      ![invite info](https://i.imgur.com/RDqtv2Q.png)
 
@@ -94,7 +94,7 @@
 
      ## 6. Send Invitation
 
-     * if the name and email are valid, it will display the message that the invitation has been successfully sent. 
+     * If the name and email are valid, it will display the message that the invitation has been successfully sent. 
 
      ![attempting inv](https://i.imgur.com/kZ7WwXg.png)
      ![succ inv](https://i.imgur.com/a9UWeqH.png)
@@ -110,23 +110,23 @@
 
      ## 2. Open the Invitation Link
 
-     * click on the "Eazy Meet" link, and it will direct you to the invitation page.
+     * Click on the "EasyMeet" link, and it will direct you to the invitation page.
      * *It might take a few seconds to load your calendar.
 
      ![loading page](https://i.imgur.com/Itx3h1C.png)
 
-     * If something went wrong, ie, the invitation is expired or the id is invalid, the error page will show up.
+     * If something went wrong, i.e., the invitation is expired or the id is invalid, the error page will show up.
     
      ![error page](https://i.imgur.com/vDwuFGG.png)
  
      ## 3. Pick your timeslot 
 
-     * After loading is finished, the inviter's calendar will be displayed, which all the events added by the inviter or other invitees are marked as "unavailable."
+     * After loading, the inviter's calendar will be displayed, with all the events added by the inviter or other invitees marked as "unavailable."
 
      ![inviteecalendar](https://i.imgur.com/TjlReKy.png)
      ## 4. Edit your appointment
 
-     * double click on the free time slots to add an appointment in, and input the appointment information. 
+     * Double click on the free time slots to add an appointment in, and input the appointment information. 
 
      ![appointment](https://i.imgur.com/ps8dtYP.png)
 
@@ -138,10 +138,10 @@
 
     ![success](https://i.imgur.com/T6C7cMg.png) 
 
-    * the appointment will be added to the inviter's calendar, and the inviter could see it from his calendar's page.
+    * The appointment will be added to the inviter's calendar, and the inviter can see it from his calendar's page.
 
     ![added](https://i.imgur.com/yZPNyiD.png)
 
-    * if the user plans to make another appointment, he is able to see his previous appointment but not able to edit it.    
+    * If the user plans to make another appointment, he is able to see his previous appointment but is not able to edit it.    
 
     ![another appointment](https://i.imgur.com/OhTwVw4.png)
