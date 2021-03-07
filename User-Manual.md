@@ -129,7 +129,7 @@
 
      ![appointment](https://i.imgur.com/ps8dtYP.png)
 
-     ## 6. Save
+     ## 5. Save
 
     * After saving it, it will display the success page.
     * If you refresh/reenter this page, this page will show the expiration page since the appointment with this invitation was already made.
@@ -145,7 +145,7 @@
 
     ![another appointment](https://i.imgur.com/OhTwVw4.png)
 
-    ## 5. Confirmation
+    ## 6. Confirmation
 
    * The confirmation email will be sent to the invitee
 
