@@ -149,9 +149,9 @@
 
    * The confirmation email will be sent to the invitee
 
-   [invitee confirm](https://i.imgur.com/pdWFUNr.png)
+   ![invitee confirm](https://i.imgur.com/pdWFUNr.png)
 
   * The confirmation email will also be sent to the inviter.
 
-  [inivter confirm](https://i.imgur.com/giH6WvV.png)
+  ![inivter confirm](https://i.imgur.com/giH6WvV.png)
    
