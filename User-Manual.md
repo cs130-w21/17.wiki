@@ -1,5 +1,3 @@
-# User Manual
-
 # Installation
 * To use the application, head over to http://www.easy-meet-w21project.com/ (it may take a bit to start if it hasn’t been accessed in a while).
 # Use Instructions
@@ -46,6 +44,7 @@
      * Now the login becomes logout, you will be logged out if you click on it.
      * "Home" will direct you to the home page, which is the current page.
      * "My Calendar" will display the synced google calendar.
+     * Since we did not implement cookies, the user will be logged out every time they refresh the page.
 
      ![Home page](https://i.imgur.com/Cy78v3d.png)
 
@@ -77,6 +76,7 @@
 
      ## 4. Generate the Link
 
+     * In order to send an invitation to your invitee to make an appointment, you need to generate a link and send an email with that link.
      * Click the "Generate Invitation"
       
      ![generate link](https://i.imgur.com/j7esAq4.png)
@@ -100,7 +100,7 @@
     
 
 * ## Secondary User: Receiving Invitations & making an appointment 
-* Secondary users can click the link in their email, and they’ll be directed to a page where they can see the inviter's available times without having to log in. Once they choose and fill an available time, the inviter's calendar will be updated and the meeting will be scheduled.
+* Secondary users can click the link in their email, and they’ll be directed to a page where they can see the inviter's available times without having to log in. Once they choose and fill in an available time, the inviter's calendar will be updated and the meeting will be scheduled.
      ## 1. Receive Invitation
     
      * The invitee who gets invited should have the following email with the link.
@@ -118,11 +118,18 @@
     
      ![error page](https://i.imgur.com/vDwuFGG.png)
  
-     ## 3. Pick your timeslot 
+     ## 3. Show the calendar 
 
      * After loading, the inviter's calendar will be displayed, with all the events added by the inviter or other invitees marked as "unavailable."
 
      ![inviteecalendar](https://i.imgur.com/TjlReKy.png)
+
+     * If you choose to log in, your personal events on your calendar will be synced and shown on the inviter's calendar in purple.
+     * If you see your personal events are not synced, you can refresh the calendar by pressing the view toggle button (day/week/month) on the right top corner.
+     ![inviteecalendar2](https://i.imgur.com/FloYbV2.png)
+     ![inviteesyncedevents](https://i.imgur.com/YyZOoWL.png)
+     
+
      ## 4. Edit your appointment
 
      * Double click on the free time slots to add an appointment in, and input the appointment information. 
@@ -133,7 +140,8 @@
 
     * After saving it, it will display the success page.
     * If you refresh/reenter this page, this page will show the expiration page since the appointment with this invitation was already made.
-    * If you want to make another appointment, another invitation is required.
+    * If you want to make another appointment, another invitation is required. 
+    * Each invitation can only schedule one appointment. 
 
     ![success](https://i.imgur.com/T6C7cMg.png) 
 
