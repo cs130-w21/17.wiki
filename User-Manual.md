@@ -124,7 +124,7 @@
 
      ![inviteecalendar](https://i.imgur.com/TjlReKy.png)
 
-     * If you choose to log in, your personal events on your calendar will be synced and shown on the inviter's calendar in purple.
+     * If you are logged in on the invitation page, your personal events on your calendar will be synced and shown on the inviter's calendar in purple.
      * If you see your personal events are not synced, you can refresh the calendar by pressing the view toggle button (day/week/month) on the right top corner.
      ![inviteecalendar2](https://i.imgur.com/FloYbV2.png)
      ![inviteesyncedevents](https://i.imgur.com/YyZOoWL.png)
