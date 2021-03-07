@@ -129,7 +129,7 @@
 
      ![appointment](https://i.imgur.com/ps8dtYP.png)
 
-     ## 5. Save
+     ## 6. Save
 
     * After saving it, it will display the success page.
     * If you refresh/reenter this page, this page will show the expiration page since the appointment with this invitation was already made.
