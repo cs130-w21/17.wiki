@@ -144,3 +144,14 @@
     * If the user plans to make another appointment, he is able to see his previous appointment but is not able to edit it.    
 
     ![another appointment](https://i.imgur.com/OhTwVw4.png)
+
+    ## 5. Confirmation
+
+   * The confirmation email will be sent to the invitee
+
+   [invitee confirm](https://i.imgur.com/pdWFUNr.png)
+
+  * The confirmation email will also be sent to the inviter.
+
+  [inivter confirm](https://i.imgur.com/giH6WvV.png)
+   
