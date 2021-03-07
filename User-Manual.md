@@ -70,8 +70,8 @@
 
      ![modify events](https://i.imgur.com/Ax6AzPC.png)
 
-    * Add the event successfully 
-    * The invitee then would see this time slot as "not available."
+    * Add the event successfully, your event will be shown in blue.
+    * The invitee then would see this time slot as "not available" in orange.
 
     ![add event](https://i.imgur.com/m7jWdQL.png)
 
