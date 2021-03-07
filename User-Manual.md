@@ -2,7 +2,6 @@
 
 # Installation
 * To use the application, head over to http://www.easy-meet-w21project.com/ (it may take a bit to start if it hasn’t been accessed in a while).
-* Have a good network
 # Use Instructions
 
 * ## Primary User: Sending Invitations & sharing schedules
