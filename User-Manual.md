@@ -155,4 +155,4 @@
 
   ![inivter confirm](https://i.imgur.com/giH6WvV.png)
    
-# Now your appointment is scheduled.
+# Now your appointment is completed!
