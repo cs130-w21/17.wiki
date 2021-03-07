@@ -21,7 +21,8 @@
      ## 2. Sync Calendar
 
      * If this is a first-time login, it will first verify if you want to give the website permission to access your account for safety.
-     * Since our application has not been verified by Google, we need to whitelist our users' emails on our google developer console before they can actually run the app properly.
+     * Since our application has not been verified by Google, we need to whitelist our users' emails on our google developer console before they can actually run the app properly. 
+     * If anyone wants to use/test our project, please reach us out using the following email to get whitelisted: easy.meet.21@gmail.com.
      * Keerti and Doruk's emails are whitelisted already so they are free to test our project.
      ![test users](https://i.imgur.com/4Kpcb0Q.png)
      
@@ -77,7 +78,7 @@
      ## 4. Generate the Link
 
      * In order to send an invitation to your invitee to make an appointment, you need to generate a link and send an email with that link.
-     * Click the "Generate Invitation"
+     * Click the "Generate Invitation" button
       
      ![generate link](https://i.imgur.com/j7esAq4.png)
 
