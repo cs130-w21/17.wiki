@@ -1,5 +1,5 @@
 # Installation
-* To use the application, head over to http://www.easy-meet-w21project.com/ (it may take a bit to start if it hasn’t been accessed in a while).
+* To use the application, head over to http://www.easy-meet-w21project.com/ (it may take a bit to start if it hasn’t been accessed in a while. If the browser says the page didn't send data, try refreshing).
 # Use Instructions
 
 * ## Primary User: Sending Invitations & sharing schedules
